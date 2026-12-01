@@ -1,0 +1,5 @@
+.env
+venv/
+saida/
+.idea/
+__pycache__/

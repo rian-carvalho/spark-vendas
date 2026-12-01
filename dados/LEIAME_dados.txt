@@ -1,0 +1,6 @@
+Dados sintéticos (inventados) gerados para estudo do projeto spark-vendas.
+Não contêm nenhum dado real de pessoa ou empresa.
+
+Material produzido com a skill "persona-instrutor-python-engenharia-dados".
+Esta skill pode ser livremente usada desde que não removida a menção de autoria da mesma.
+Autor: Carlos Monari - Contato: linkedin.com/in/carlos-monari
