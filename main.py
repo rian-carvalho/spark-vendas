@@ -4,7 +4,6 @@ from pipeline.limpeza import converter_tipos, remover_duplicadas, separar_sem_va
 from pipeline.enriquecimento import juntar_lojas
 from pipeline.agregacao import calcular_valor_total, total_por_loja, total_por_regiao
 from pipeline.exportacao import montar_revisao, gerar_excel
-from pipeline.banco import testar_conexao
 from pipeline.banco import testar_conexao, gravar_tabela
 
 spark = criar_sessao()

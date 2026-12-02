@@ -21,7 +21,7 @@ O relatório sai em `saida/relatorio_vendas_2024-01-08.xlsx`.
 - `enriquecimento.py`: junta com o cadastro de lojas
 - `agregacao.py`: soma por loja e por região
 - `exportacao.py`: gera o Excel
-- - `config.py`: lê as configurações do `.env`
+- `config.py`: lê as configurações do `.env`
 - `banco.py`: testa a conexão e grava as tabelas no PostgreSQL
 
 ## Regras de limpeza
@@ -30,7 +30,7 @@ O relatório sai em `saida/relatorio_vendas_2024-01-08.xlsx`.
 - Vendas sem valor vão pra aba **Revisão**
 - Vendas de loja fora do cadastro vão pra aba **Revisão**
 
-##
+## Banco de dados
 - PostgreSQL rodando, com um banco criado (ex.: `spark_db`)
 - Driver JDBC em `jars/postgresql-42.7.10.jar`
 - Copiar `.env.example` para `.env` e preencher os dados do banco
